@@ -1,23 +1,10 @@
-# Rick Averesch – persoonlijke website
+# [rickaveresch.nl](https://rickaveresch.nl)
 
-Welkom op [rickaveresch.nl](https://rickaveresch.nl), mijn online portfolio voor games, projecten en webontwikkeling.
+Mijn persoonlijke website en online cv, met een paar van m'n [projecten](https://rickaveresch.nl/projects).
 
-## Over de site
-Deze site combineert mijn interesse in programmeren, design en animatie.
+<details>
+<summary>De site lokaal draaien</summary>
 
-## Gebruikte technologieën
-- Next.js
-- Tailwind CSS
-- JavaScript
-- Canvas & shaders (achtergrondanimaties)
-- Framer Motion voor animaties
-
-## Wat vind je hier?
-- Overzicht van projecten met screenshots en korte beschrijvingen
-- Visuele experimenten (animaties en shaders)
-- Instelbare achtergronden en sliders
-
-## Installatie en ontwikkeling
 ```bash
 git clone https://github.com/R1nkol/rickaveresch.nl.git
 cd rickaveresch.nl
@@ -57,3 +44,5 @@ geen toegang tot de contactberichten. De server gebruikt de databaseverbinding.
 
 Stel bij je hostingprovider dezelfde `DATABASE_URL` in voordat je de site opnieuw
 deployt. `.env.local` is uitgesloten van Git en wordt niet meegepubliceerd.
+
+</details>
